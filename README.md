@@ -70,6 +70,31 @@ The screening process applied formal exclusion and inclusion checks, including:
 - confirmation of AI, blockchain, and quantum relevance
 - full-text review for vague abstracts or unclear AI methodology
 
+
+## Search Strategy
+
+A structured search strategy was applied across five scholarly databases: Web of Science, Scopus, IEEE Xplore, ScienceDirect, and ACM Digital Library. The search terms were grouped around the three core technology pillars of the review: blockchain, quantum technologies, and artificial intelligence. Database-specific syntax was used where necessary, while preserving conceptual consistency across all searches. The publication period was limited to 2016--2025.
+
+\begin{table}[!h]
+\caption{Summary of Search Criteria and Strategies}
+\label{tab:search_criteria}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}p{0.24\columnwidth}p{0.72\columnwidth}@{}}
+\hline
+\textbf{Database} & \textbf{Search Strategy} \\
+\hline
+Web of Science & All Fields search combining blockchain-related terms, quantum/post-quantum terms, and AI/ML-related terms. The search covered publications from 2016--2025. \\
+Scopus & TITLE-ABS-KEY search using equivalent blockchain, quantum, and AI/ML terms, restricted to publications from 2016--2025. \\
+IEEE Xplore & All Metadata search combining blockchain/distributed ledger terms, quantum/post-quantum terms, and AI/ML/deep learning terms. \\
+ScienceDirect & Keyword-based search combining blockchain or smart contract terms with post-quantum/quantum-safe/QKD terms and machine learning/deep learning terms. The search covered publications from 2016--2025. \\
+ACM Digital Library & All-field search combining blockchain, distributed ledger, smart contract, quantum, post-quantum, quantum-safe, QKD/QRNG, QML, and AI/ML-related terms, with the publication date limited to 2016--2025. \\
+\hline
+\end{tabular}
+\end{table}
+
 The main screening outputs include:
 
 ```text
@@ -236,23 +261,18 @@ The repository provides:
 
 ## Authors
 
-- Yahaya Saidu  
-- Shuhaida Mohamed Shuhidan  
-- Shehu Lukman Ayinla  
-- Isiaka Shuaibu  
-- Dahiru Adamu Aliyu  
+Author-identifying information has been removed to preserve anonymity during peer review.
 
 ---
 
-
 ## Citation
 
-If you use this repository, please cite the associated paper and repository.
+If you use this repository, please cite the associated paper and repository after the peer-review process is completed.
 
 ```bibtex
 @article{AI_BC_QC_SLR,
   title   = {Triadic Convergence of Artificial Intelligence, Blockchain, and Quantum Technologies: A Systematic Literature Review and Research Agenda},
-  author  = {Author Names},
+  author  = {Anonymous},
   journal = {Journal Name},
   year    = {2026},
   note    = {Repository supporting systematic review materials}
@@ -269,9 +289,4 @@ This repository is released for academic and research use. Please see the `LICEN
 
 ## Contact
 
-**Corresponding Contact Person:**  
-Saidu Yahaya  
-Email: yahayasaidu17@gmail.com
-
-For questions regarding the dataset, screening workflow, coding framework, or reproducibility materials, please contact the repository maintainer.
-
+Contact information has been removed to preserve author anonymity during peer review.
