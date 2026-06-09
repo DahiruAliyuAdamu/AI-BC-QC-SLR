@@ -73,27 +73,84 @@ The screening process applied formal exclusion and inclusion checks, including:
 
 ## Search Strategy
 
-A structured search strategy was applied across five scholarly databases: Web of Science, Scopus, IEEE Xplore, ScienceDirect, and ACM Digital Library. The search terms were grouped around the three core technology pillars of the review: blockchain, quantum technologies, and artificial intelligence. Database-specific syntax was used where necessary, while preserving conceptual consistency across all searches. The publication period was limited to 2016--2025.
+A structured search strategy was applied across five scholarly databases: **Web of Science**, **Scopus**, **IEEE Xplore**, **ScienceDirect**, and **ACM Digital Library**. The search terms were grouped around the three core technology pillars of the review: **blockchain**, **quantum technologies**, and **artificial intelligence**. Database-specific syntax was used where necessary, while preserving conceptual consistency across all searches. The publication period was limited to **2016--2025**.
 
-\begin{table}[!h]
-\caption{Summary of Search Criteria and Strategies}
-\label{tab:search_criteria}
-\centering
-\scriptsize
-\setlength{\tabcolsep}{3pt}
-\renewcommand{\arraystretch}{1.08}
-\begin{tabular}{@{}p{0.24\columnwidth}p{0.72\columnwidth}@{}}
-\hline
-\textbf{Database} & \textbf{Search Strategy} \\
-\hline
-Web of Science & All Fields search combining blockchain-related terms, quantum/post-quantum terms, and AI/ML-related terms. The search covered publications from 2016--2025. \\
-Scopus & TITLE-ABS-KEY search using equivalent blockchain, quantum, and AI/ML terms, restricted to publications from 2016--2025. \\
-IEEE Xplore & All Metadata search combining blockchain/distributed ledger terms, quantum/post-quantum terms, and AI/ML/deep learning terms. \\
-ScienceDirect & Keyword-based search combining blockchain or smart contract terms with post-quantum/quantum-safe/QKD terms and machine learning/deep learning terms. The search covered publications from 2016--2025. \\
-ACM Digital Library & All-field search combining blockchain, distributed ledger, smart contract, quantum, post-quantum, quantum-safe, QKD/QRNG, QML, and AI/ML-related terms, with the publication date limited to 2016--2025. \\
-\hline
-\end{tabular}
-\end{table}
+### Summary of Database Search Criteria
+
+| Database | Search Field / Scope | Core Search Strategy | Limit Applied |
+|---|---|---|---|
+| **Web of Science** | All Fields | Combined blockchain-related terms with quantum/post-quantum terms and AI/ML-related terms. | 2016--2025 |
+| **Scopus** | TITLE-ABS-KEY | Used equivalent blockchain, quantum, and AI/ML terms across titles, abstracts, and keywords. | 2016--2025 |
+| **IEEE Xplore** | All Metadata | Combined blockchain/distributed ledger terms with quantum/post-quantum and AI/ML/deep learning terms. | Database filtering and metadata search |
+| **ScienceDirect** | Keyword-based search | Combined blockchain or smart contract terms with post-quantum/quantum-safe/QKD terms and machine learning/deep learning terms. | 2016--2025 |
+| **ACM Digital Library** | All Fields | Combined blockchain, distributed ledger, smart contract, quantum, post-quantum, QKD/QRNG, QML, and AI/ML-related terms. | 01/01/2016--12/31/2025 |
+
+<details>
+<summary><strong>View exact database search strings</strong></summary>
+
+#### Web of Science
+
+```text
+((blockchain OR "distributed ledger" OR DLT OR "smart contract*")
+AND (quantum OR "post-quantum" OR "quantum-safe" OR "quantum resistant"
+OR "quantum key distribution" OR QKD OR QRNG OR "quantum machine learning"
+OR QML OR "quantum blockchain")
+AND ("artificial intelligence" OR "machine learning" OR "deep learning"
+OR "reinforcement learning" OR "neural network*"))
+
+Field: All Fields
+Year range: 2016--2025
+```
+
+#### Scopus
+
+```text
+TITLE-ABS-KEY((blockchain OR "distributed ledger" OR DLT OR "smart contract*")
+AND (quantum OR "post-quantum" OR "quantum-safe" OR "quantum-resistant"
+OR "quantum key distribution" OR QKD OR QRNG OR "quantum machine learning"
+OR QML OR "quantum blockchain")
+AND ("artificial intelligence" OR "machine learning" OR "deep learning"
+OR "reinforcement learning" OR "neural network*"))
+AND PUBYEAR > 2015 AND PUBYEAR < 2026
+```
+
+#### IEEE Xplore
+
+```text
+("All Metadata":"blockchain" OR "All Metadata":"distributed ledger"
+OR "All Metadata":"DLT")
+AND ("All Metadata":"quantum" OR "All Metadata":"post-quantum"
+OR "All Metadata":"quantum-safe")
+AND ("All Metadata":"artificial intelligence" OR "All Metadata":"machine learning"
+OR "All Metadata":"deep learning")
+```
+
+#### ScienceDirect
+
+```text
+(blockchain OR "distributed ledger" OR "smart contract")
+AND ("post-quantum" OR "quantum-safe" OR "quantum key distribution")
+AND ("deep learning" OR "machine learning")
+
+Year range: 2016--2025
+```
+
+#### ACM Digital Library
+
+```text
+[[All: "blockchain"] OR [All: "distributed ledger"] OR [All: dlt]
+OR [All: "smart contract*"]]
+AND [[All: quantum] OR [All: "post quantum"] OR [All: "quantum-safe"]
+OR [All: "quantum resistant"] OR [All: "quantum key distribution"]
+OR [All: qkd] OR [All: qrng] OR [All: "quantum machine learning"]
+OR [All: qml] OR [All: "quantum blockchain"]]
+AND [[All: "artificial intelligence"] OR [All: "machine learning"]
+OR [All: "deep learning"] OR [All: "reinforcement learning"]
+OR [All: "neural network*"]]
+AND [E-Publication Date: (01/01/2016 TO 12/31/2025)]
+```
+
+</details>
 
 The main screening outputs include:
 
