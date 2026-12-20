@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite these supporting research materials if you use them."
+title: "Triadic Convergence of AI, Blockchain, and Quantum Computing Technologies: A Comprehensive Review"
+type: dataset
+authors:
+  - name: "Anonymous"
+abstract: "Supporting research materials for a systematic literature review of artificial intelligence, blockchain and quantum computing convergence, covering 2019–2026. The repository documents the study selection, quality assessment, data extraction, classification framework and research findings for 52 included studies."
+license: CC-BY-4.0
+keywords:
+  - systematic literature review
+  - artificial intelligence
+  - blockchain
+  - quantum computing
+  - triadic convergence

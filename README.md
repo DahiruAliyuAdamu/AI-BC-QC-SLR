@@ -2,7 +2,7 @@
 
 This repository supports a systematic literature review (SLR) of the convergence of artificial intelligence (AI), blockchain (BC), and quantum computing (QC). The materials document the review methodology, study-selection process, classification framework, extracted study-level evidence, descriptive analyses, and the proposed reference architecture and assessment procedure.
 
-The revised review covers peer-reviewed publications from **2019 to 2026**, with the final search conducted on **26 September 2026**. A total of **3,590 records** were identified across five scholarly databases, and **52 studies** were retained for the final synthesis.
+The review covers peer-reviewed publications from **2019 to 2026**, with the final search conducted on **26 September 2026**. A total of **3,590 records** were identified across five scholarly databases, and **52 studies** were retained for the final synthesis.
 
 ## Review overview
 
@@ -139,7 +139,7 @@ The review uses a five-criterion quality rubric. Each criterion is scored **1** 
 
 `Total_Score = QA1 + QA2 + QA3 + QA4 + QA5`
 
-The inclusion threshold is **4.5/5**. The revised manuscript reports that 52 of 279 assessed studies met the threshold (18.64%), and 227 were excluded (81.36%).
+The inclusion threshold is **4.5/5**. The manuscript reports that 52 of 279 assessed studies met the threshold (18.64%), and 227 were excluded (81.36%).
 
 The distribution reported in Figure 4 is:
 
@@ -160,11 +160,11 @@ The distribution reported in Figure 4 is:
   <img src="outputs/figures/Figure%204%20Quality%20score%20distribution%20of%20the%20publications.png" alt="Quality score distribution of the publications" width="760"/>
 </p>
 
-Appendix II documents quality assessment and scoring. Figure 4 presents the aggregate quality score distribution for the 279 assessed studies.
+The [quality assessment workbook](data/Quality%20Assessment%20Scores.xlsx) records QA1–QA5, total scores and inclusion decisions for the 279 assessed studies. Appendix II describes the assessment materials, and Figure 4 shows the aggregate score distribution.
 
 ## Data extraction and classification framework
 
-The principal extraction workbook contains the final 52 included studies (P01–P52). The worksheet `Data_extraction_52` contains one row per included study and 28 extraction fields. Use this worksheet for the final synthesis, rather than the intermediate screening, old/new inclusion, or merged worksheets.
+The [data extraction and synthesis workbook](data/P01-P52_SLR_Data_Extraction_and_Synthesis.xlsx) contains the 52 included studies (P01–P52). The `Data_extraction_52` worksheet is the reference for study-level synthesis, with 52 records, 28 extraction fields and a separate `Maturity_Code` field. The other worksheets document the screening and extraction process.
 
 The extracted fields include bibliographic identification, the integration pattern and its description, proposed architecture, application domain, use case, problem class, AI techniques and tasks, BC technologies and responsibilities, consensus/algorithms, quantum-related roles and techniques, collective role, maturity, evaluation environment, validation methods, data availability, evaluation metrics and author-reported limitations.
 
@@ -207,11 +207,11 @@ These categories distinguish different implementation requirements and evaluatio
 
 The manuscript reports no confirmed operational deployment of a complete triadic system and no end-to-end triadic validation. Validation strategies include simulation-based benchmarking, prototype or hardware-based evaluation, and formal security or mathematical analysis. Four studies (7.69%) reported public code repositories. These results highlight gaps in integrated benchmarking and reproducibility rather than establishing performance advantages for the proposed architectures.
 
-Maturity classifications in the extraction workbook include narrative descriptions and shorthand labels. The M1–M5 rubric provides a consistent basis for aggregating these classifications.
+The `Maturity_Code` column in `Data_extraction_52` records the M1–M5 classification for each study using the maturity rubric in Table 10. The original maturity descriptions are retained alongside these codes to document the supporting evidence. The distribution can be reproduced using an Excel pivot table that counts study identifiers grouped by `Maturity_Code`.
 
 ## Reference architecture and assessment procedure
 
-Section 5 of the revised manuscript proposes a function-oriented architecture informed by the synthesised evidence. It consists of four layers:
+Section 5 of the manuscript proposes a function-oriented architecture informed by the synthesised evidence. It consists of four layers:
 
 1. **Data and Computing Infrastructure:** data sources, communication networks, cloud/edge resources, classical processors, BC infrastructure, and quantum hardware or simulation environments where relevant.
 2. **Core Triadic Convergence Engine:** AI intelligence, BC trust and governance, and task-specific quantum-related services interacting through T1, T2 and T3 integration pathways.
@@ -240,35 +240,32 @@ The architecture and assessment procedure are research-derived proposals. Their 
 
 ## Repository structure
 
-The repository layout below organises the final research materials and supporting analysis resources. Relative figure and data links follow this structure.
-
 ```text
 AI-BC-QC-SLR/
 ├── README.md
-├── LICENSE                                  # repository licence
-├── CITATION.cff                             # citation metadata
-├── requirements.txt                         # Python dependencies
-├── search_strategy/                         # search histories, RIS files and identification logs
-├── screening/                               # selection records and verified QA data
+├── LICENSE
+├── CITATION.cff
+├── Search Results/                           # bibliographic search collections (RIS)
+├── screening/                               # study-selection records
 ├── data/
+│   ├── Quality Assessment Scores.xlsx
 │   └── P01-P52_SLR_Data_Extraction_and_Synthesis.xlsx
-├── coding_framework/                        # taxonomy and coding/maturity dictionaries
-├── scripts/                                 # analysis scripts
 ├── outputs/
-│   ├── figures/                             # 16 revised figures from figures.zip
-│   └── tables/                              # aggregate tables
+│   └── figures/                             # Figures 1–16
 └── supplementary_materials/
-    └── Appendices_I-V.docx
+    └── Supplementary_Materials_Apendixes.docx
 ```
 
-| Revised material | Repository destination | Description |
-|---|---|---|
-| `P01-P52_SLR_Data_Extraction_and_Synthesis(1).xlsx` | [`data/P01-P52_SLR_Data_Extraction_and_Synthesis.xlsx`](data/P01-P52_SLR_Data_Extraction_and_Synthesis.xlsx) | Final extraction workbook; `Data_extraction_52` is the synthesis worksheet |
-| `Apendix I-IV.docx` | [`supplementary_materials/Appendices_I-V.docx`](supplementary_materials/Appendices_I-V.docx) | Supplementary material, containing sections labelled Appendices I–V |
-| `figures.zip` | `outputs/figures/` | All 16 figures; preserve exact filenames |
-| `Complete_Manuscript_Revised.docx` | Manuscript (maintain separately or share in accordance with the review policy) | Revised manuscript, used as the basis for the README |
-
-The search, screening, coding and analysis directories organise the supporting workflow. The final `Data_extraction_52` worksheet is the reference for study-level synthesis and any derived data exports.
+| Research material | Description |
+|---|---|
+| `Search Results/` | Bibliographic search collections in RIS format. |
+| `screening/` | Folder for screening and study-selection records. |
+| [Quality assessment scores](data/Quality%20Assessment%20Scores.xlsx) | Study-level quality assessment of 279 records, including QA1–QA5, total score and inclusion status. |
+| [Data extraction and synthesis](data/P01-P52_SLR_Data_Extraction_and_Synthesis.xlsx) | Extracted evidence for P01–P52, including integration patterns, maturity, validation and reproducibility. |
+| [Supplementary materials](supplementary_materials/Supplementary_Materials_Apendixes.docx) | Appendices I–V, including search strategy, quality assessment, data extraction, classification evidence and DOI links. |
+| `outputs/figures/` | The 16 figures associated with the review. |
+| [Licence](LICENSE) | CC BY 4.0 for the original research materials. |
+| [Citation metadata](CITATION.cff) | Citation details for the repository. |
 
 ### Supplementary materials
 
@@ -284,13 +281,7 @@ The appendix document contains the following labelled sections:
 
 ## Figures
 
-Extract `figures.zip` into `outputs/` (the archive already contains the root `figures/` folder):
-
-```bash
-unzip figures.zip -d outputs
-```
-
-The revised manuscript figures are indexed below. The original archive filenames are preserved in the links.
+The figures are indexed below by their numbering in the manuscript.
 
 | Figure | Caption / description |
 |---:|---|
@@ -313,24 +304,13 @@ The revised manuscript figures are indexed below. The original archive filenames
 
 ## Reproducibility
 
-To reproduce the descriptive and synthesis results:
+The repository provides the study-level data, assessment methodology, classification evidence and figures from the review. Descriptive results can be reproduced using spreadsheet filters and pivot tables.
 
-1. Open the extraction workbook and select `Data_extraction_52`.
-2. Confirm that the worksheet contains exactly 52 unique identifiers, P01–P52, and no duplicate included-study titles.
-3. Normalise categorical labels, particularly the integration taxonomy and maturity levels, using the documented coding criteria.
-4. Recalculate publication trends, application-domain counts, component responsibilities, maturity, validation, and reproducibility summaries. Use the complete bibliographic records or supporting metadata for venue, publisher and first-author country where these fields are not explicitly captured in the final extraction sheet.
-5. Compare the resulting counts and percentages with the revised manuscript tables and figures. Document any reconciliation or classification changes rather than silently altering the source data.
-6. Consult the search, screening and quality assessment records to trace study selection and inclusion decisions.
-
-For the Python analysis workflow, install the dependencies specified in the repository and use the final extraction workbook or its corresponding CSV export:
-
-```bash
-pip install -r requirements.txt
-```
-
-Use the input format and commands documented for the relevant analysis scripts. Compare regenerated results against the final manuscript, tables and figures.
-
-Do not distribute copyrighted full-text publications without permission. Share permissible metadata, review-derived coding and supporting evidence.
+1. Use the `Quality Assessment` worksheet to count records by `Total_Score` and `Status`. The inclusion threshold is 4.5 out of 5.
+2. Use `Data_extraction_52` as the source for the 52 included studies. Paper identifiers P01–P52 connect the extraction workbook, quality assessment workbook and supplementary materials.
+3. Group the integration pattern classifications by T1, T2 and T3. Group the `Maturity_Code` field by M1–M5 to obtain the maturity distribution.
+4. Summarise publication years, application domains, functional roles, evaluation environments, validation methods and data availability using the extraction fields and the classification evidence in Appendix IV. Use supplementary bibliographic metadata for publication-type, publisher and geographical distributions.
+5. Refer to the search expressions and study-selection methodology in Appendix I, the quality assessment records, and the figure index for the corresponding research outputs.
 
 ## Research implications
 
@@ -343,25 +323,16 @@ The principal research priorities identified by the review are:
 
 The results should be interpreted in light of the five-database and English-language scope, potential screening and classification subjectivity, the stringent quality threshold, heterogeneous evaluation settings, and the 26 September 2026 search cut-off.
 
-## Authors and citation
+## Citation
 
-Author-identifying details are withheld in this README to preserve the existing peer-review anonymity convention. Ensure that any manuscript, appendix, workbook reviewer labels, or links shared during blinded review comply with the applicable anonymity requirements.
+Authorship is anonymised for peer review. Citation metadata are provided in [CITATION.cff](CITATION.cff).
 
-If citing this work before publication, use the revised title and identify it as an unpublished manuscript. Update the bibliographic entry with the publication details and repository identifier when available.
+Suggested citation:
 
-```bibtex
-@unpublished{AI_BC_QC_SLR_2026,
-  title  = {Triadic Convergence of AI, Blockchain, and Quantum Computing Technologies: A Comprehensive Review},
-  author = {{Anonymous}},
-  year   = {2026},
-  note   = {Systematic literature review; manuscript and supporting materials}
-}
-```
+> Anonymous. (2026). *Triadic convergence of AI, blockchain, and quantum computing technologies: A comprehensive review* [Supporting research materials].
 
 ## Licence
 
-Refer to the repository's `LICENSE` file for the applicable terms, if provided. This README does not establish a separate licence for third-party publications or data.
+The original review-derived data, documentation and figures are licensed under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for the full licence text.
 
-## Contact
-
-Contact information is withheld in this README to preserve the existing peer-review anonymity convention.
+The licence applies only to materials for which the review authors hold the necessary rights. Third-party publications, abstracts, database-exported records and other third-party material retain their respective rights and terms of use.
